@@ -1,0 +1,30 @@
+/* 全局重置，清除浏览器默认样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 让body和html占满整个窗口，隐藏滚动条，避免出现白边 */
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #87CEEB; /* 模拟MC的天空蓝背景，更贴合方块游戏的感觉 */
+}
+
+/* 根容器占满全屏，让游戏画布能铺满整个窗口 */
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* 给游戏的UI（比如准星、血量条）预留空间，不会被画布挡住 */
+.game-ui {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* 让UI不阻挡鼠标对游戏画布的操作 */
+}
